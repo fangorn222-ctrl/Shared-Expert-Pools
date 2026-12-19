@@ -27,8 +27,4 @@ The author clarified the relaxation and stopping rule, the distinction between c
 
 Grok, Gemini, Copilot, Kimi and DeepSeek reviewed drafts, raised questions about architectural reasoning and helped cross-check parameter counts. The author used those responses to identify ambiguities and revisit assumptions. Agreement across systems provides no experimental evidence for SEP.
 
-## Preparing v3.0
-
-The author clarified the relaxation and stopping rule, the distinction between coverage and sharing efficiency, and the goal of changing node profiles without reloading weights. ChatGPT assisted in designing and sizing SEP-133B, developing the calibration and experimental protocol, and preparing the manuscript, diagrams, repository documentation and Python arithmetic checks.
-
 The current proposal remains untrained. Neither the author nor these systems report measured SEP performance.
