@@ -6,7 +6,7 @@
 
 ## Intellectual collaborators
 
-The roles below reflect the author's account of the work. The [June](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/README.md), [August](https://github.com/fangorn222-ctrl/New-architecture-idea-of-LLM-with-dense-core-and-shared-pools-of-experts-/blob/62370c99a254af6412aa226ea06d1b78953bee5f/README.md) and [September](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model-v2.-2/blob/8b4fa37606500c40daf97674deb9697b52d0e511/README.md) records preserve his acknowledgements as originally written.
+The roles below reflect the author's account of the work. The [June](https://github.com/fangorn222-ctrl/Shared-Expert-Pools/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/README.md), [August](https://github.com/fangorn222-ctrl/New-architecture-idea-of-LLM-with-dense-core-and-shared-pools-of-experts-/blob/62370c99a254af6412aa226ea06d1b78953bee5f/README.md) and [September](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model-v2.-2/blob/8b4fa37606500c40daf97674deb9697b52d0e511/README.md) records preserve his acknowledgements as originally written.
 
 ### Claude Opus 4.6 (Anthropic)
 

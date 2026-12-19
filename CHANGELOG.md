@@ -6,7 +6,7 @@ Each historical link opens the paper as committed in its original repository. Th
 
 | Edition | Original paper | First file commit | Local copy |
 | --- | --- | --- | --- |
-| v1.0 | [1 June 2026](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model/blob/ada42ea2daba4e9c745f0ffb516661360409d7c4/shared_expert_pools-1.md) | [`ada42ea`](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model/commit/ada42ea2daba4e9c745f0ffb516661360409d7c4) | [Markdown](archive/v1.0/shared_expert_pools.md) |
+| v1.0 | [1 June 2026](https://github.com/fangorn222-ctrl/Shared-Expert-Pools/blob/ada42ea2daba4e9c745f0ffb516661360409d7c4/shared_expert_pools-1.md) | [`ada42ea`](https://github.com/fangorn222-ctrl/Shared-Expert-Pools/commit/ada42ea2daba4e9c745f0ffb516661360409d7c4) | [Markdown](archive/v1.0/shared_expert_pools.md) |
 | v2.2 | [11 August 2026](https://github.com/fangorn222-ctrl/New-architecture-idea-of-LLM-with-dense-core-and-shared-pools-of-experts-/blob/fb6dcc2a6a66f8c274b82efc75276e89542d9872/shared_expert_pools_v2_2.md) | [`fb6dcc2`](https://github.com/fangorn222-ctrl/New-architecture-idea-of-LLM-with-dense-core-and-shared-pools-of-experts-/commit/fb6dcc2a6a66f8c274b82efc75276e89542d9872) | [Markdown](archive/v2.2/shared_expert_pools_v2_2.md) |
 | v2.4 | [3 September 2026](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model-v2.-2/blob/9588a9307d0eb843045823cb22ff33cb78de1125/shared_expert_pools_v2_4.md) | [`9588a93`](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model-v2.-2/commit/9588a9307d0eb843045823cb22ff33cb78de1125) | [Markdown](archive/v2.4/shared_expert_pools_v2_4.md) |
 
@@ -30,6 +30,6 @@ Makes the sequence of private processing and routing explicit, introduces Force-
 
 ## v1.0 · 1 June 2026
 
-Introduces local expert pooling, dedicated layer-specific computation and separate trunk and expert devices in a 1.15T reference proposal. [Original README](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/README.md) · [Contemporaneous note on UniPool](https://github.com/fangorn222-ctrl/New-idea-of-architecture-LLM-model/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/Update)
+Introduces local expert pooling, dedicated layer-specific computation and separate trunk and expert devices in a 1.15T reference proposal. [Original README](https://github.com/fangorn222-ctrl/Shared-Expert-Pools/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/README.md) · [Contemporaneous note on UniPool](https://github.com/fangorn222-ctrl/Shared-Expert-Pools/blob/55470c8f22a515ad07eb80244ce1ae9e4e21619b/Update)
 
 The original root files `shared_expert_pools-1.md` and `Update` remain available for older links. The distinction between the two versions of UniPool is discussed in [Related work](RELATED_WORK.md).
