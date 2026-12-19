@@ -19,6 +19,10 @@ Extended architectural discussions, hardware deployment analysis, identification
 - Formulation of the portability hypothesis linking Micro-FFN capacity to the depth-specific remainder.
 - Storage and compute analysis, and contributions to D/E/C training including hierarchical self-distillation.
 
+### ChatGPT 6.3 (OpenAI) — contributions to v3.0:
+
+The author clarified the relaxation and stopping rule, the distinction between coverage and sharing efficiency, and the goal of changing node profiles without reloading weights. ChatGPT 6.3 assisted in designing and sizing SEP-133B (133.163B parameters, 54-layer layout, three execution profiles), developing the calibration and experimental protocol, preparing the falsification criteria, and authoring the manuscript, diagrams, repository documentation, and the Python arithmetic audit script (tools/sep133b_audit.py).
+
 ### Additional review
 
 Grok, Gemini, Copilot, Kimi and DeepSeek reviewed drafts, raised questions about architectural reasoning and helped cross-check parameter counts. The author used those responses to identify ambiguities and revisit assumptions. Agreement across systems provides no experimental evidence for SEP.
